@@ -5,7 +5,7 @@
 
 
 网站地址：https://kdown.moiu.cn/free/#/index
-免费版本每天有5次机会，基本够用，且不限制大小，更多使用请访问 https://shop.moiu.cn
+免费版本每天有20次机会，基本够用，且不限制大小，更多使用请访问 https://shop.moiu.cn
 
 购买Pro后体验不限制下载，当然也可以去各大视频平台推广，获得不限制卡密
 
